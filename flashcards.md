@@ -100,3 +100,35 @@ The compressed representation of the input data located at the bottleneck of the
 
 *Deck: AutoEncodeTest | Added: 2026-02-03 23:18:50*
 ---
+
+## What are the 3 axioms of a metric space?
+1. Non-negativity / Identity of Indiscernibles
+2. Symmetry
+3. Triangle Inequality
+
+*Deck: machine learning | Added: 2026-02-03 23:27:08*
+---
+
+## Metric Space Axiom: Non-negativity
+d(x, y) >= 0 for all x, y
+
+*Deck: machine learning | Added: 2026-02-03 23:27:08*
+---
+
+## Metric Space Axiom: Identity of Indiscernibles
+d(x, y) = 0 iff x = y
+
+*Deck: machine learning | Added: 2026-02-03 23:27:08*
+---
+
+## Metric Space Axiom: Symmetry
+d(x, y) = d(y, x)
+
+*Deck: machine learning | Added: 2026-02-03 23:27:08*
+---
+
+## Metric Space Axiom: Triangle Inequality
+d(x, z) <= d(x, y) + d(y, z)
+
+*Deck: machine learning | Added: 2026-02-03 23:27:08*
+---
