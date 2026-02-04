@@ -70,3 +70,33 @@ This card should stay in pending until committed.
 
 *Deck: VerificationDeck | Added: 2026-02-03 23:15:32*
 ---
+
+## What is an Autoencoder?
+A type of artificial neural network used to learn efficient data codings in an unsupervised manner. It aims to learn a representation (encoding) for a set of data, typically for dimensionality reduction.
+
+*Deck: AutoEncodeTest | Added: 2026-02-03 23:18:49*
+---
+
+## What are the two main components of an Autoencoder architecture?
+It consists of two main parts:\n1. **Encoder**: Compresses the input into a latent-space representation.\n2. **Decoder**: Reconstructs the input from the latent representation.
+
+*Deck: AutoEncodeTest | Added: 2026-02-03 23:18:49*
+---
+
+## What is the Latent Space (or Bottleneck) in an Autoencoder?
+The compressed representation of the input data located at the bottleneck of the network. The autoencoder is forced to learn the most important features of the data to reconstruct it from this compressed state.
+
+*Deck: AutoEncodeTest | Added: 2026-02-03 23:18:50*
+---
+
+## What is the primary loss function used to train a standard Autoencoder?
+**Reconstruction Loss**. It measures the difference between the original input and the reconstructed output (e.g., using Mean Squared Error). The network minimizes this loss during training.
+
+*Deck: AutoEncodeTest | Added: 2026-02-03 23:18:50*
+---
+
+## Name 3 common applications of Autoencoders.
+1. Denoising (removing noise from images/audio)\n2. Dimensionality Reduction (similar to PCA)\n3. Anomaly Detection\n4. Generative Models (Variational Autoencoders)
+
+*Deck: AutoEncodeTest | Added: 2026-02-03 23:18:50*
+---
